@@ -1,7 +1,7 @@
-** Uradjeno:**
+### Uradjeno:
 * Postavljena osnova projekta
 * Podesavanje kamere
 * Iscrtavanje poda
 
-** Plan:**
+### ** Plan:**
 * Iscrtati i podesiti valjak i loptu
