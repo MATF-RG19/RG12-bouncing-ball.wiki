@@ -3,5 +3,5 @@
 * Podesavanje kamere
 * Iscrtavanje poda
 
-### ** Plan:**
+### Plan:
 * Iscrtati i podesiti valjak i loptu
