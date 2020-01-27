@@ -1,5 +1,5 @@
 Osmišljavanje generalnog koncepta projekta kao i metoda implementacije.
 
-Izgubio sam skrinsot skiciranja projekta i detalja. 
+Izgubio sam skrinšot skiciranja projekta i detalja. 
 
-Ako nadjem, postavicu...
+Ako nadjem, postaviću...
